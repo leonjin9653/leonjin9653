@@ -1,4 +1,4 @@
-# Hi, I'm Leon 👋
+# Hi, I'm Leon 
 
 I'm a first-year **B.CFM (Computing and Financial Management) student at the University of Waterloo, double majoring in Computer Science and Finance**. I'm interested in tech and finance, and I want to work as a software engineer.
 
