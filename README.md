@@ -18,6 +18,11 @@ A momentum trading system built from scratch in Python, with walk-forward out-of
 
 `FastAPI` `PostgreSQL` `React` `Leaflet` `GitHub Actions`
 
+### 💼 [Portfolio Maker](https://github.com/leonjin9653/portfolio-maker)
+A robo-advisor built for the CFM 101 term project that builds two rule-compliant portfolios for clients with opposite goals. It uses constrained optimization (minimum variance on a Ledoit-Wolf covariance matrix) under stock and sector caps, Bayesian tuning with Optuna checked by walk-forward validation and a locked hold-out, and a validator that rechecks every rule from the final share counts.
+
+`Python` `SciPy` `scikit-learn` `Optuna` `pandas`
+
 ### 🐍 [Python Projects](https://github.com/leonjin9653/python-projects)
 Early finance tools from when I was learning: a backtester, a technical indicator library, a portfolio simulator and a rule-based signal generator.
 
